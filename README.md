@@ -2,10 +2,6 @@
 
 This is a full-stack web application built in 3 days, featuring user authentication, a protected dashboard, and full CRUD functionality. The project is built with a scalable, serverless-first architecture using Next.js and MongoDB.
 
-## ✨ Live Demo
-
-[Link to your deployed Vercel/Netlify app]
-
 ## 🚀 Core Features
 
 - **Authentication**: Secure user registration, login, and logout flow using Next-Auth (Auth.js)
@@ -32,8 +28,8 @@ To run this project locally, follow these steps:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Foizn-mp4/notebook
-cd notebook
+git clone https://github.com/Foizn-mp4/notes-webapp
+cd notes-webapp
 ```
 
 ### 2. Install Dependencies
