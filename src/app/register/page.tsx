@@ -60,7 +60,8 @@ export default function RegisterPage() {
   };
 
   return (
-    <div className="flex justify-center items-center min-h-screen">
+    <div className="flex justify-center items-center py-12"> 
+{/* py-12 just adds some vertical padding */}
       <Card className="w-[350px]">
         <CardHeader>
           <CardTitle>Register</CardTitle>
